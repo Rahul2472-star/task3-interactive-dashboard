@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Task 3 Interactive Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div>
+        <p class="eyebrow">Task 3</p>
+        <h1>Customer Segmentation Dashboard</h1>
+        <p id="datasetMeta" class="subtle"></p>
+      </div>
+      <div class="header-actions">
+        <button id="resetFilters" class="button secondary" type="button">Reset</button>
+        <button id="downloadCsv" class="button primary" type="button">Export CSV</button>
+      </div>
+    </header>
+
+    <main class="layout">
+      <aside class="filters" aria-label="Dashboard filters">
+        <h2>Filters</h2>
+        <label>
+          Segment
+          <select id="segmentFilter"></select>
+        </label>
+        <label>
+          Category
+          <select id="categoryFilter"></select>
+        </label>
+        <label>
+          Channel
+          <select id="channelFilter"></select>
+        </label>
+        <label>
+          Status
+          <select id="statusFilter"></select>
+        </label>
+        <label>
+          Month
+          <select id="monthFilter"></select>
+        </label>
+      </aside>
+
+      <section class="content">
+        <section id="kpiGrid" class="kpi-grid" aria-label="KPI summary"></section>
+
+        <section class="grid two-col">
+          <article class="panel">
+            <div class="panel-heading">
+              <h2>Monthly Realized Sales</h2>
+              <span class="badge">Trend</span>
+            </div>
+            <div id="monthlyChart" class="chart"></div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-heading">
+              <h2>Category Performance</h2>
+              <span class="badge green">Revenue</span>
+            </div>
+            <div id="categoryChart" class="chart"></div>
+          </article>
+        </section>
+
+        <section class="grid two-col">
+          <article class="panel">
+            <div class="panel-heading">
+              <h2>Segment Mix</h2>
+              <span class="badge amber">Customers</span>
+            </div>
+            <div id="segmentChart" class="chart compact"></div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-heading">
+              <h2>Deep-Dive Finding</h2>
+              <span class="badge">Focus</span>
+            </div>
+            <div id="findingBox" class="finding-box"></div>
+          </article>
+        </section>
+
+        <section class="panel">
+          <div class="panel-heading">
+            <h2>Top Customers</h2>
+            <span id="rowCount" class="badge green"></span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Customer</th>
+                  <th>Segment</th>
+                  <th>Orders</th>
+                  <th>Realized Sales</th>
+                  <th>Delivery Rate</th>
+                  <th>Risk Rate</th>
+                  <th>Primary Category</th>
+                </tr>
+              </thead>
+              <tbody id="customerTable"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-heading">
+            <h2>KPI Definitions</h2>
+            <span class="badge">Formulas</span>
+          </div>
+          <div id="definitionGrid" class="definition-grid"></div>
+        </section>
+      </section>
+    </main>
+
+    <script src="data/dashboard_data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

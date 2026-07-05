@@ -1,0 +1,16 @@
+customer_id,customer_name,city,orders,delivered_orders,returned_orders,cancelled_orders,booked_sales,realized_sales,avg_order_value,first_order_date,last_order_date,active_months,categories_purchased,primary_category,recency_days,delivery_rate,return_cancel_rate,repeat_customer,estimated_lifetime_value,segment
+C010,Tara Singh,Chandigarh,16,6,6,4,67771.52,48429.31,4235.72,2025-01-09,2025-05-09,5,4,Sports,52,0.375,0.625,True,242146.55,At-Risk / Recovery
+C003,Kabir Rao,Delhi,13,5,4,4,77686.41,28011.65,5975.8777,2025-01-02,2025-06-23,6,4,Sports,7,0.3846,0.6154,True,168069.9,At-Risk / Recovery
+C004,Meera Iyer,Bengaluru,14,3,6,5,47583.76,24329.48,3398.84,2025-01-04,2025-06-27,6,4,Electronics,3,0.2143,0.7857,True,145976.88,At-Risk / Recovery
+C008,Sara Khan,Hyderabad,12,6,2,4,28772.18,18370.78,2397.6817,2025-01-23,2025-06-25,4,4,Electronics,5,0.5,0.5,True,73483.12,At-Risk / Recovery
+C002,Diya Mehta,Mumbai,14,4,4,6,89800.25,11004.95,6414.3036,2025-01-05,2025-06-21,5,4,Home & Kitchen,9,0.2857,0.7143,True,55024.75,At-Risk / Recovery
+CUST_GENERATED_0029,Nikhil Verma,Pune,1,0,1,0,252.95,0.0,252.95,2025-02-04,2025-02-04,1,1,Stationery,146,0.0,1.0,False,0.0,At-Risk / Recovery
+CUST_GENERATED_0087,Ishaan Patel,Surat,1,0,1,0,12484.56,0.0,12484.56,2025-06-03,2025-06-03,1,1,Sports,27,0.0,1.0,False,0.0,At-Risk / Recovery
+CUST_GENERATED_0145,Rohan Das,Kolkata,1,0,0,1,705.08,0.0,705.08,2025-02-17,2025-02-17,1,1,Home & Kitchen,133,0.0,1.0,False,0.0,At-Risk / Recovery
+C009,Nikhil Verma,Pune,12,6,4,2,80877.61,52991.1,6739.8008,2025-01-27,2025-06-24,6,4,Home & Kitchen,6,0.5,0.5,True,317946.6,Champion Customers
+C005,Rohan Das,Kolkata,12,6,3,3,58328.86,41378.39,4860.7383,2025-01-09,2025-06-30,6,4,Home & Kitchen,0,0.5,0.5,True,248270.34,Champion Customers
+C006,Ananya Nair,Kochi,12,6,2,4,61488.32,35614.39,5124.0267,2025-01-21,2025-06-25,6,4,Electronics,5,0.5,0.5,True,213686.34,Champion Customers
+C007,Ishaan Patel,Surat,13,7,2,4,41700.55,14404.46,3207.7346,2025-01-04,2025-06-29,6,4,Stationery,1,0.5385,0.4615,True,86426.76,Growth Prospects
+CUST_GENERATED_0058,Sara Khan,Hyderabad,1,1,0,0,7069.2,7069.2,7069.2,2025-05-28,2025-05-28,1,1,Sports,33,1.0,0.0,False,7069.2,Growth Prospects
+CUST_GENERATED_0116,Ananya Nair,Kochi,1,1,0,0,5047.04,5047.04,5047.04,2025-05-15,2025-05-15,1,1,Home & Kitchen,46,1.0,0.0,False,5047.04,Growth Prospects
+C001,Aarav Sharma,Ahmedabad,15,9,4,2,50627.57,34183.59,3375.1713,2025-01-01,2025-06-23,6,4,Electronics,7,0.6,0.4,True,205101.54,Loyal Multi-Buyers
